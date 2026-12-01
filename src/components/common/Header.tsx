@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-do
 import { ICategory } from '../../types';
 import useAPI from '../../hooks/useAPI';
 import { BASE_URL } from '../../services/api';
+import NavItem from './NavItem';
 import SearchForm from '../SearchForm';
 
 const Header: React.FC = () => {
@@ -45,6 +46,7 @@ const Header: React.FC = () => {
 
                 <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '30px', maxWidth: '100%' }}>
 
+                    {/* ô tìm kiếm: chỉ giữ từ khóa khi đang ở trang /tim-kiem */}
                     <SearchForm
                         initialKeyword={location.pathname === '/tim-kiem' ? params.get('q') || '' : ''}
                         onSearch={(q) => navigate(`/tim-kiem?${new URLSearchParams({ q })}`)}
@@ -74,21 +76,16 @@ const Header: React.FC = () => {
                 {loading && <span style={{ color: '#999', fontWeight: 'normal' }}>Đang tải danh mục...</span>}
                 {error && <span style={{ color: 'red', fontWeight: 'normal' }}>Không tải được danh mục</span>}
 
-                {categories?.map((cat) => (
-                    <Link
-                        key={cat.id}
-                        to={`/the-thao/${cat.id}`}
-                        style={{
-                            color: '#333',
-                            textDecoration: 'none',
-                            transition: 'color 0.2s'
-                        }}
-                        onMouseEnter={(e) => (e.currentTarget.style.color = '#008b3e')}
-                        onMouseLeave={(e) => (e.currentTarget.style.color = '#333')}
-                    >
-                        {cat.name}
-                    </Link>
-                ))}
+                {/* chỉ hiện mục cha, mục con nằm trong menu xổ xuống */}
+                {categories
+                    ?.filter((cat) => !cat.parentId)
+                    .map((cat) => (
+                        <NavItem
+                            key={cat.id}
+                            category={cat}
+                            subItems={categories.filter((sub) => sub.parentId === cat.id)}
+                        />
+                    ))}
             </nav>
 
         </header>
