@@ -11,7 +11,16 @@
     { "id": "chuyen-nhuong", "name": "Chuyển nhượng" },
     { "id": "c1", "name": "Cúp C1", "parentId": "chau-au" },
     { "id": "europa-league", "name": "Europa League", "parentId": "chau-au" },
-    { "id": "conference-league", "name": "Europa Conference League", "parentId": "chau-au" }
+    { "id": "conference-league", "name": "Europa Conference League", "parentId": "chau-au" },
+    { "id": "fa-cup", "name": "FA Cup", "parentId": "anh" },
+    { "id": "efl-cup", "name": "Cúp Liên đoàn Anh", "parentId": "anh" },
+    { "id": "copa-del-rey", "name": "Cúp Nhà Vua", "parentId": "tay-ban-nha" },
+    { "id": "coppa-italia", "name": "Coppa Italia", "parentId": "y" },
+    { "id": "coupe-de-france", "name": "Cúp Quốc gia Pháp", "parentId": "phap" },
+    { "id": "dfb-pokal", "name": "Cúp Quốc gia Đức", "parentId": "duc" },
+    { "id": "v-league", "name": "V-League", "parentId": "viet-nam" },
+    { "id": "cup-quoc-gia", "name": "Cúp Quốc gia Việt Nam", "parentId": "viet-nam" },
+    { "id": "doi-tuyen", "name": "Đội tuyển Việt Nam", "parentId": "viet-nam" }
   ],
   "news": [
     {
@@ -37,7 +46,7 @@
       "categoryId": "anh",
       "title": "Man City bám sát ngôi đầu sau trận thắng đậm",
       "summary": "Đội bóng thành Manchester thắng 4-0 trên sân nhà...",
-      "content": "Đội bóng thành Manchester thắng 4-0 trên sân nhà... Noi dung chi tiet (du lieu mau).",
+      "content": "Đội bóng thành Manchester thắng 4-0 trên sân nhà...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-08T18:00:00Z"
     },
@@ -46,7 +55,7 @@
       "categoryId": "anh",
       "title": "Liverpool gia hạn hợp đồng với trụ cột hàng tiền vệ",
       "summary": "CLB xác nhận bản hợp đồng mới có thời hạn đến 2030...",
-      "content": "CLB xác nhận bản hợp đồng mới có thời hạn đến 2030... Noi dung chi tiet (du lieu mau).",
+      "content": "CLB xác nhận bản hợp đồng mới có thời hạn đến 2030...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-05T09:00:00Z"
     },
@@ -55,7 +64,7 @@
       "categoryId": "tay-ban-nha",
       "title": "Barcelona thắng derby, áp sát Real Madrid",
       "summary": "Trận cầu 3-1 với hai bàn thắng trong hiệp hai...",
-      "content": "Trận cầu 3-1 với hai bàn thắng trong hiệp hai... Noi dung chi tiet (du lieu mau).",
+      "content": "Trận cầu 3-1 với hai bàn thắng trong hiệp hai...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-08T20:00:00Z"
     },
@@ -64,7 +73,7 @@
       "categoryId": "tay-ban-nha",
       "title": "Atletico thay đổi chiến thuật sau chuỗi trận khó khăn",
       "summary": "HLV cho biết sẽ thử nghiệm sơ đồ ba trung vệ...",
-      "content": "HLV cho biết sẽ thử nghiệm sơ đồ ba trung vệ... Noi dung chi tiet (du lieu mau).",
+      "content": "HLV cho biết sẽ thử nghiệm sơ đồ ba trung vệ...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-04T10:00:00Z"
     },
@@ -73,7 +82,7 @@
       "categoryId": "y",
       "title": "Inter giữ vững ngôi đầu Serie A",
       "summary": "Chiến thắng 2-1 trước đối thủ cùng thành phố...",
-      "content": "Chiến thắng 2-1 trước đối thủ cùng thành phố... Noi dung chi tiet (du lieu mau).",
+      "content": "Chiến thắng 2-1 trước đối thủ cùng thành phố...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-09T19:00:00Z"
     },
@@ -82,7 +91,7 @@
       "categoryId": "y",
       "title": "Juventus tìm giải pháp cho hàng công",
       "summary": "Ban lãnh đạo xem xét nhiều phương án trong kỳ chuyển nhượng...",
-      "content": "Ban lãnh đạo xem xét nhiều phương án trong kỳ chuyển nhượng... Noi dung chi tiet (du lieu mau).",
+      "content": "Ban lãnh đạo xem xét nhiều phương án trong kỳ chuyển nhượng...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-06T08:00:00Z"
     },
@@ -91,7 +100,7 @@
       "categoryId": "phap",
       "title": "PSG thắng nhẹ nhàng ở vòng đấu cuối tuần",
       "summary": "Chiến thắng 3-0 giúp PSG nới rộng khoảng cách...",
-      "content": "Chiến thắng 3-0 giúp PSG nới rộng khoảng cách... Noi dung chi tiet (du lieu mau).",
+      "content": "Chiến thắng 3-0 giúp PSG nới rộng khoảng cách...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-09T21:00:00Z"
     },
@@ -100,7 +109,7 @@
       "categoryId": "phap",
       "title": "Marseille hòa kịch tính trên sân khách",
       "summary": "Bàn gỡ hòa 2-2 đến ở phút bù giờ cuối cùng...",
-      "content": "Bàn gỡ hòa 2-2 đến ở phút bù giờ cuối cùng... Noi dung chi tiet (du lieu mau).",
+      "content": "Bàn gỡ hòa 2-2 đến ở phút bù giờ cuối cùng...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-07T17:00:00Z"
     },
@@ -109,7 +118,7 @@
       "categoryId": "duc",
       "title": "Bayern Munich thắng 5-1, nới rộng khoảng cách",
       "summary": "Hàng công thi đấu bùng nổ trong trận đấu cuối tuần...",
-      "content": "Hàng công thi đấu bùng nổ trong trận đấu cuối tuần... Noi dung chi tiet (du lieu mau).",
+      "content": "Hàng công thi đấu bùng nổ trong trận đấu cuối tuần...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-08T16:00:00Z"
     },
@@ -118,7 +127,7 @@
       "categoryId": "duc",
       "title": "Dortmund chia điểm trong trận cầu nhiều bàn thắng",
       "summary": "Tỷ số 3-3 khiến cuộc đua top 4 thêm khó đoán...",
-      "content": "Tỷ số 3-3 khiến cuộc đua top 4 thêm khó đoán... Noi dung chi tiet (du lieu mau).",
+      "content": "Tỷ số 3-3 khiến cuộc đua top 4 thêm khó đoán...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-07T18:00:00Z"
     },
@@ -127,7 +136,7 @@
       "categoryId": "c1",
       "title": "Champions League: những điểm nhấn của lượt đấu mới",
       "summary": "Nhiều đội bóng lớn giành chiến thắng ở lượt đấu mới nhất...",
-      "content": "Nhiều đội bóng lớn giành chiến thắng ở lượt đấu mới nhất... Noi dung chi tiet (du lieu mau).",
+      "content": "Nhiều đội bóng lớn giành chiến thắng ở lượt đấu mới nhất...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-06T23:00:00Z"
     },
@@ -136,7 +145,7 @@
       "categoryId": "europa-league",
       "title": "Europa League: đại diện nước Anh thắng ngược",
       "summary": "Trận đấu có hai bàn thắng trong 10 phút cuối...",
-      "content": "Trận đấu có hai bàn thắng trong 10 phút cuối... Noi dung chi tiet (du lieu mau).",
+      "content": "Trận đấu có hai bàn thắng trong 10 phút cuối...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-05T22:00:00Z"
     },
@@ -145,7 +154,7 @@
       "categoryId": "tin-nong",
       "title": "Tin nóng: HLV đội tuyển công bố danh sách tập trung",
       "summary": "Danh sách gồm nhiều gương mặt trẻ lần đầu được triệu tập...",
-      "content": "Danh sách gồm nhiều gương mặt trẻ lần đầu được triệu tập... Noi dung chi tiet (du lieu mau).",
+      "content": "Danh sách gồm nhiều gương mặt trẻ lần đầu được triệu tập...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-10T07:00:00Z"
     },
@@ -154,7 +163,7 @@
       "categoryId": "viet-nam",
       "title": "V-League: vòng đấu cuối tuần nhiều bất ngờ",
       "summary": "Đội dẫn đầu bất ngờ để thua trên sân nhà...",
-      "content": "Đội dẫn đầu bất ngờ để thua trên sân nhà... Noi dung chi tiet (du lieu mau).",
+      "content": "Đội dẫn đầu bất ngờ để thua trên sân nhà...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-09T12:00:00Z"
     },
@@ -163,7 +172,7 @@
       "categoryId": "chuyen-nhuong",
       "title": "Chuyển nhượng: CLB lớn nhắm tiền đạo trẻ",
       "summary": "Mức phí được đồn đoán vượt 60 triệu euro...",
-      "content": "Mức phí được đồn đoán vượt 60 triệu euro... Noi dung chi tiet (du lieu mau).",
+      "content": "Mức phí được đồn đoán vượt 60 triệu euro...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-10T11:00:00Z"
     },
@@ -172,7 +181,7 @@
       "categoryId": "chau-au",
       "title": "Bóng đá châu Âu: tâm điểm cuối tuần",
       "summary": "Các giải đấu hàng đầu châu lục bước vào vòng đấu hấp dẫn...",
-      "content": "Các giải đấu hàng đầu châu lục bước vào vòng đấu hấp dẫn... Noi dung chi tiet (du lieu mau).",
+      "content": "Các giải đấu hàng đầu châu lục bước vào vòng đấu hấp dẫn...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-10T15:00:00Z"
     },
@@ -181,9 +190,90 @@
       "categoryId": "conference-league",
       "title": "Conference League: cuộc đua vào vòng loại trực tiếp",
       "summary": "Nhiều đội bóng cạnh tranh suất đi tiếp ở lượt đấu mới...",
-      "content": "Nhiều đội bóng cạnh tranh suất đi tiếp ở lượt đấu mới... Noi dung chi tiet (du lieu mau).",
+      "content": "Nhiều đội bóng cạnh tranh suất đi tiếp ở lượt đấu mới...",
       "imageUrl": "https://placehold.co/600x400/png",
       "publishedAt": "2026-11-06T21:00:00Z"
+    },
+    {
+      "id": "n-fa-cup",
+      "categoryId": "fa-cup",
+      "title": "Vòng FA Cup: các đội bóng lớn thắng nhọc",
+      "summary": "Nhiều trận đấu cần đến hiệp phụ mới phân thắng bại...",
+      "content": "Nhiều trận đấu cần đến hiệp phụ mới phân thắng bại...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T19:00:00Z"
+    },
+    {
+      "id": "n-efl-cup",
+      "categoryId": "efl-cup",
+      "title": "Cúp Liên đoàn Anh: bất ngờ ở tứ kết",
+      "summary": "Đội bóng hạng dưới loại đối thủ Ngoại hạng Anh...",
+      "content": "Đội bóng hạng dưới loại đối thủ Ngoại hạng Anh...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T21:00:00Z"
+    },
+    {
+      "id": "n-copa-del-rey",
+      "categoryId": "copa-del-rey",
+      "title": "Cúp Nhà Vua: Real Madrid vào vòng tiếp theo",
+      "summary": "Chiến thắng thuyết phục giúp đội chủ nhà đi tiếp...",
+      "content": "Chiến thắng thuyết phục giúp đội chủ nhà đi tiếp...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T20:00:00Z"
+    },
+    {
+      "id": "n-coppa-italia",
+      "categoryId": "coppa-italia",
+      "title": "Coppa Italia: Inter thắng dễ ở vòng 16 đội",
+      "summary": "Hàng công thi đấu hiệu quả với hai bàn thắng...",
+      "content": "Hàng công thi đấu hiệu quả với hai bàn thắng...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T18:00:00Z"
+    },
+    {
+      "id": "n-coupe-de-france",
+      "categoryId": "coupe-de-france",
+      "title": "Cúp Quốc gia Pháp: PSG giành vé đi tiếp",
+      "summary": "Chiến thắng 4-0 trước đội bóng hạng ba...",
+      "content": "Chiến thắng 4-0 trước đội bóng hạng ba...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T17:00:00Z"
+    },
+    {
+      "id": "n-dfb-pokal",
+      "categoryId": "dfb-pokal",
+      "title": "Cúp Quốc gia Đức: Bayern thắng đậm",
+      "summary": "Đội bóng xứ Bavaria thắng 6-0 ở vòng hai...",
+      "content": "Đội bóng xứ Bavaria thắng 6-0 ở vòng hai...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T16:00:00Z"
+    },
+    {
+      "id": "n-v-league",
+      "categoryId": "v-league",
+      "title": "V-League: cuộc đua vô địch nóng lên",
+      "summary": "Hai đội dẫn đầu cách nhau chỉ hai điểm sau vòng đấu mới...",
+      "content": "Hai đội dẫn đầu cách nhau chỉ hai điểm sau vòng đấu mới...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T12:00:00Z"
+    },
+    {
+      "id": "n-cup-quoc-gia",
+      "categoryId": "cup-quoc-gia",
+      "title": "Cúp Quốc gia Việt Nam: bốc thăm vòng tứ kết",
+      "summary": "Các cặp đấu được xác định với nhiều trận đấu hấp dẫn...",
+      "content": "Các cặp đấu được xác định với nhiều trận đấu hấp dẫn...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T09:00:00Z"
+    },
+    {
+      "id": "n-doi-tuyen",
+      "categoryId": "doi-tuyen",
+      "title": "Đội tuyển Việt Nam: HLV chốt danh sách đá giao hữu",
+      "summary": "Danh sách gồm nhiều gương mặt trẻ cạnh tranh suất đá chính...",
+      "content": "Danh sách gồm nhiều gương mặt trẻ cạnh tranh suất đá chính...",
+      "imageUrl": "https://placehold.co/600x400/png",
+      "publishedAt": "2026-11-11T08:00:00Z"
     }
   ],
   "standings": [
@@ -234,7 +324,15 @@
     { "id": "45", "leagueId": "c1", "team": "Arsenal", "points": 9, "position": 5, "played": 4, "goalDifference": 5 },
     { "id": "46", "leagueId": "c1", "team": "PSG", "points": 9, "position": 6, "played": 4, "goalDifference": 4 },
     { "id": "47", "leagueId": "c1", "team": "Real Madrid", "points": 9, "position": 7, "played": 4, "goalDifference": 3 },
-    { "id": "48", "leagueId": "c1", "team": "Man City", "points": 7, "position": 8, "played": 4, "goalDifference": 2 }
+    { "id": "48", "leagueId": "c1", "team": "Man City", "points": 7, "position": 8, "played": 4, "goalDifference": 2 },
+    { "id": "49", "leagueId": "v-league", "team": "Thể Công Viettel", "points": 23, "position": 1, "played": 10, "goalDifference": 12 },
+    { "id": "50", "leagueId": "v-league", "team": "Công an Hà Nội", "points": 21, "position": 2, "played": 10, "goalDifference": 9 },
+    { "id": "51", "leagueId": "v-league", "team": "Nam Định", "points": 20, "position": 3, "played": 10, "goalDifference": 8 },
+    { "id": "52", "leagueId": "v-league", "team": "Hải Phòng", "points": 18, "position": 4, "played": 10, "goalDifference": 5 },
+    { "id": "53", "leagueId": "v-league", "team": "Thanh Hóa", "points": 16, "position": 5, "played": 10, "goalDifference": 2 },
+    { "id": "54", "leagueId": "v-league", "team": "Becamex TP.HCM", "points": 14, "position": 6, "played": 10, "goalDifference": 0 },
+    { "id": "55", "leagueId": "v-league", "team": "SLNA", "points": 12, "position": 7, "played": 10, "goalDifference": -3 },
+    { "id": "56", "leagueId": "v-league", "team": "Hoàng Anh Gia Lai", "points": 10, "position": 8, "played": 10, "goalDifference": -6 }
   ],
   "matches": [
     { "id": "1", "leagueId": "anh", "homeTeam": "Arsenal", "awayTeam": "Chelsea", "homeScore": 2, "awayScore": 1, "kickoff": "2026-11-07T12:30:00Z", "status": "finished" },
@@ -272,6 +370,12 @@
     { "id": "33", "leagueId": "c1", "homeTeam": "Liverpool", "awayTeam": "Barcelona", "homeScore": null, "awayScore": null, "kickoff": "2026-11-21T12:30:00Z", "status": "scheduled" },
     { "id": "34", "leagueId": "c1", "homeTeam": "Bayern Munich", "awayTeam": "Man City", "homeScore": null, "awayScore": null, "kickoff": "2026-11-21T15:00:00Z", "status": "scheduled" },
     { "id": "35", "leagueId": "c1", "homeTeam": "Inter", "awayTeam": "Real Madrid", "homeScore": null, "awayScore": null, "kickoff": "2026-11-22T13:00:00Z", "status": "scheduled" },
-    { "id": "36", "leagueId": "c1", "homeTeam": "PSG", "awayTeam": "Arsenal", "homeScore": null, "awayScore": null, "kickoff": "2026-11-22T14:30:00Z", "status": "scheduled" }
+    { "id": "36", "leagueId": "c1", "homeTeam": "PSG", "awayTeam": "Arsenal", "homeScore": null, "awayScore": null, "kickoff": "2026-11-22T14:30:00Z", "status": "scheduled" },
+    { "id": "37", "leagueId": "v-league", "homeTeam": "Thể Công Viettel", "awayTeam": "Nam Định", "homeScore": 2, "awayScore": 1, "kickoff": "2026-11-21T11:00:00Z", "status": "finished" },
+    { "id": "38", "leagueId": "v-league", "homeTeam": "Công an Hà Nội", "awayTeam": "Hải Phòng", "homeScore": 1, "awayScore": 1, "kickoff": "2026-11-22T12:00:00Z", "status": "finished" },
+    { "id": "39", "leagueId": "v-league", "homeTeam": "Nam Định", "awayTeam": "Công an Hà Nội", "homeScore": null, "awayScore": null, "kickoff": "2026-12-05T11:00:00Z", "status": "scheduled" },
+    { "id": "40", "leagueId": "v-league", "homeTeam": "Hải Phòng", "awayTeam": "Thanh Hóa", "homeScore": null, "awayScore": null, "kickoff": "2026-12-05T13:00:00Z", "status": "scheduled" },
+    { "id": "41", "leagueId": "v-league", "homeTeam": "Becamex TP.HCM", "awayTeam": "Thể Công Viettel", "homeScore": null, "awayScore": null, "kickoff": "2026-12-06T11:00:00Z", "status": "scheduled" },
+    { "id": "42", "leagueId": "v-league", "homeTeam": "SLNA", "awayTeam": "Hoàng Anh Gia Lai", "homeScore": null, "awayScore": null, "kickoff": "2026-12-06T13:00:00Z", "status": "scheduled" }
   ]
 }
