@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ICategory } from '../../types';
 import useAPI from '../../hooks/useAPI';
 import { BASE_URL } from '../../services/api';
+import NavItem from './NavItem';
 
 const Header: React.FC = () => {
     const { data: categories, loading, error } = useAPI<ICategory[]>(`${BASE_URL}/categories`);
@@ -77,21 +78,16 @@ const Header: React.FC = () => {
                 {loading && <span style={{ color: '#999', fontWeight: 'normal' }}>Đang tải danh mục...</span>}
                 {error && <span style={{ color: 'red', fontWeight: 'normal' }}>Không tải được danh mục</span>}
 
-                {categories?.map((cat) => (
-                    <Link
-                        key={cat.id}
-                        to={`/the-thao/${cat.id}`}
-                        style={{
-                            color: '#333',
-                            textDecoration: 'none',
-                            transition: 'color 0.2s'
-                        }}
-                        onMouseEnter={(e) => (e.currentTarget.style.color = '#008b3e')}
-                        onMouseLeave={(e) => (e.currentTarget.style.color = '#333')}
-                    >
-                        {cat.name}
-                    </Link>
-                ))}
+                {/* chi hien muc cha, muc con nam trong menu xo xuong */}
+                {categories
+                    ?.filter((cat) => !cat.parentId)
+                    .map((cat) => (
+                        <NavItem
+                            key={cat.id}
+                            category={cat}
+                            subItems={categories.filter((sub) => sub.parentId === cat.id)}
+                        />
+                    ))}
             </nav>
 
         </header>
