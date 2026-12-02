@@ -1,7 +1,7 @@
 export interface ICategory {
     id: string;
     name: string;
-    parentId?: string; // co thi nam trong muc cha
+    parentId?: string;
 }
 
 export interface INews {
@@ -31,8 +31,17 @@ export interface IMatch {
     leagueId: string;
     homeTeam: string;
     awayTeam: string;
-    homeScore: number | null; // chua da thi la null
+    homeScore: number | null;
     awayScore: number | null;
-    kickoff: string; // gio da dang ISO, vd: 2026-11-21T12:30:00Z
+    kickoff: string; // gio da dang
     status: MatchStatus;
+}
+
+export interface ITopScorer {
+    id: string;
+    leagueId: string;
+    player: string;
+    team: string;
+    goals: number;
+    position: number;
 }

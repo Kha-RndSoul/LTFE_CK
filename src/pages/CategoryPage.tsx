@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom';
 import { ICategory, INews } from '../types';
 import useAPI from '../hooks/useAPI';
 import { BASE_URL } from '../services/api';
-import { getSidebarLeagueId } from '../utils/leagues';
+import { getSidebarLeagueId, LEAGUE_NAMES } from '../utils/leagues';
 import NewsCard from '../components/common/NewsCard';
 import Sidebar from '../components/sidebar/Sidebar';
 
@@ -32,6 +32,11 @@ const CategoryPage: React.FC = () => {
     const loading = catLoading || newsLoading;
     const sidebarLeagueId = getSidebarLeagueId(categoryId, category?.parentId);
 
+    // muc cha la 1 giai thi hien ten giai giong menu
+    const pageTitle = category
+        ? (!category.parentId && LEAGUE_NAMES[category.id]) || category.name
+        : 'Chuyên mục';
+
     const renderNews = () => {
         if (loading) return <p>Đang tải tin tức...</p>;
         if (catError && catError.includes('404')) return <p>Không tìm thấy chuyên mục này.</p>;
@@ -54,7 +59,7 @@ const CategoryPage: React.FC = () => {
         <div style={{ display: 'grid', gridTemplateColumns: '7fr 3fr', gap: '30px' }}>
             <section>
                 <h2 style={{ borderBottom: '2px solid #00285e', paddingBottom: '10px' }}>
-                    {category ? category.name : 'Chuyên mục'}
+                    {pageTitle}
                 </h2>
                 {renderNews()}
             </section>
