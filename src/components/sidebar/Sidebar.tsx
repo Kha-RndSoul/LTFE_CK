@@ -1,21 +1,29 @@
-import React from 'react';
-import StandingsWidget from './StandingsWidget';
-import MatchScheduleWidget from './MatchScheduleWidget';
-import TopScorersWidget from './TopScorersWidget';
-import { DEFAULT_LEAGUE_ID } from '../../utils/leagues';
+import { useEffect, useState } from "react";
+import { DEFAULT_LEAGUE_ID } from "../../utils/leagues";
+import LeagueTabs from "./LeagueTabs";
+import StandingsWidget from "./StandingsWidget";
+import MatchScheduleWidget from "./MatchScheduleWidget";
 
-interface SidebarProps {
+interface Props {
     leagueId?: string;
 }
 
-const Sidebar: React.FC<SidebarProps> = ({ leagueId = DEFAULT_LEAGUE_ID }) => {
+const Sidebar = ({ leagueId = DEFAULT_LEAGUE_ID }: Props) => {
+
+    const [active, setActive] = useState(leagueId);
+
+    // doi trang thi dat lai tab theo giai cua trang
+    useEffect(() => {
+        setActive(leagueId);
+    }, [leagueId]);
+
     return (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
-            {/* moi widget tu fetch rieng, widget nay loi thi widget kia van chay */}
-            <StandingsWidget leagueId={leagueId} />
-            <MatchScheduleWidget leagueId={leagueId} />
-            <TopScorersWidget leagueId={leagueId} />
-        </div>
+        <aside>
+            <LeagueTabs active={active} onChange={setActive} />
+            <StandingsWidget leagueId={active} />
+            <MatchScheduleWidget leagueId={active} />
+            {/* neu da co TopScorersWidget thi giu lai o day, truyen leagueId={active} */}
+        </aside>
     );
 };
 
