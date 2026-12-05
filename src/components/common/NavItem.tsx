@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { ICategory } from '../../types';
 import { LEAGUE_NAMES } from '../../utils/leagues';
 
@@ -10,9 +10,19 @@ interface NavItemProps {
 
 const NavItem: React.FC<NavItemProps> = ({ category, subItems }) => {
     const [isHover, setIsHover] = useState<boolean>(false);
+    const [hoveredSubTo, setHoveredSubTo] = useState<string | null>(null);
+    const location = useLocation();
+    const currentPath = decodeURIComponent(location.pathname);
+
     const hasSub = subItems.length > 0;
 
-    // neu muc cha la 1 giai thi dong dau la chinh giai do
+    // Đánh dấu active
+    const isActive =
+        currentPath === `/the-thao/${category.id}` ||
+        subItems.some((sub) => currentPath === `/the-thao/${sub.id}`);
+
+    const isHighlighted = isHover || isActive;
+
     const menuItems: { to: string; label: string }[] = [];
     if (LEAGUE_NAMES[category.id]) {
         menuItems.push({ to: `/the-thao/${category.id}`, label: LEAGUE_NAMES[category.id] });
@@ -24,57 +34,78 @@ const NavItem: React.FC<NavItemProps> = ({ category, subItems }) => {
     return (
         <div
             onMouseEnter={() => setIsHover(true)}
-            onMouseLeave={() => setIsHover(false)}
+            onMouseLeave={() => {
+                setIsHover(false);
+                setHoveredSubTo(null);
+            }}
             style={{
                 position: 'relative',
                 padding: '12px 0',
                 margin: '-12px 0',
-                borderBottom: isHover ? '2px solid #008b3e' : '2px solid transparent',
             }}
         >
             <Link
                 to={`/the-thao/${category.id}`}
                 style={{
-                    color: isHover ? '#008b3e' : '#333',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px',
+                    color: isHighlighted ? '#008b3e' : '#333',
                     textDecoration: 'none',
                     transition: 'color 0.2s',
                 }}
             >
-                {category.name}
+                <span>{category.name}</span>
             </Link>
 
-            {/* menu xo xuong */}
+            {/* Dropdown menu */}
             {hasSub && isHover && (
                 <div
                     style={{
                         position: 'absolute',
                         top: '100%',
                         left: 0,
-                        minWidth: '260px',
-                        backgroundColor: '#f0f0f0',
-                        boxShadow: '0 4px 10px rgba(0,0,0,0.15)',
+                        minWidth: '250px',
+                        backgroundColor: '#ffffff',
+                        border: '1px solid #e5e7eb',
+                        borderTop: '2px solid #008b3e',
+                        borderRadius: '0 0 6px 6px',
+                        boxShadow: '0 6px 16px rgba(0, 0, 0, 0.12)',
                         zIndex: 1000,
                         fontWeight: 'normal',
-                        fontSize: '16px',
+                        fontSize: '15px',
+                        overflow: 'hidden',
                     }}
                 >
-                    {menuItems.map((item) => (
-                        <Link
-                            key={item.to}
-                            to={item.to}
-                            onClick={() => setIsHover(false)} // bam xong thi dong menu
-                            style={{
-                                display: 'block',
-                                padding: '12px 24px',
-                                color: '#222',
-                                textDecoration: 'none',
-                            }}
-                            onMouseEnter={(e) => (e.currentTarget.style.color = '#008b3e')}
-                            onMouseLeave={(e) => (e.currentTarget.style.color = '#222')}
-                        >
-                            {item.label}
-                        </Link>
-                    ))}
+                    {menuItems.map((item) => {
+                        const isItemActive = currentPath === item.to;
+                        const isItemHovered = hoveredSubTo === item.to;
+
+                        return (
+                            <Link
+                                key={item.to}
+                                to={item.to}
+                                onClick={() => setIsHover(false)}
+                                onMouseEnter={() => setHoveredSubTo(item.to)}
+                                onMouseLeave={() => setHoveredSubTo(null)}
+                                style={{
+                                    display: 'block',
+                                    padding: '11px 20px',
+                                    color: isItemActive || isItemHovered ? '#008b3e' : '#222',
+                                    backgroundColor: isItemActive
+                                        ? '#eaf7f0'
+                                        : isItemHovered
+                                            ? '#f8faf9'
+                                            : 'transparent',
+                                    fontWeight: isItemActive ? 600 : 400,
+                                    textDecoration: 'none',
+                                    transition: 'background-color 0.15s, color 0.15s',
+                                }}
+                            >
+                                {item.label}
+                            </Link>
+                        );
+                    })}
                 </div>
             )}
         </div>
