@@ -12,6 +12,8 @@ const Header: React.FC = () => {
     const [params] = useSearchParams();
     const { data: categories, loading, error } = useAPI<ICategory[]>(`${BASE_URL}/categories`);
 
+    const isHomeActive = location.pathname === '/';
+
     const getCurrentDate = () => {
         const options: Intl.DateTimeFormatOptions = {
             weekday: 'long',
@@ -61,15 +63,25 @@ const Header: React.FC = () => {
 
             <nav style={{
                 display: 'flex',
+                flexWrap: 'wrap',
                 alignItems: 'center',
                 padding: '12px 40px',
-                gap: '25px',
-                overflowX: 'auto',
-                whiteSpace: 'nowrap',
+                rowGap: '12px',
+                columnGap: '25px',
                 fontWeight: 'bold',
                 fontSize: '15px'
             }}>
-                <Link to="/" style={{ textDecoration: 'none', fontSize: '18px' }}>
+                <Link
+                    to="/"
+                    style={{
+                        textDecoration: 'none',
+                        fontSize: '18px',
+                        padding: '4px 8px',
+                        borderRadius: '6px',
+                        backgroundColor: isHomeActive ? '#eaf7f0' : 'transparent',
+                        transition: 'background-color 0.2s'
+                    }}
+                >
                     🏠
                 </Link>
 
