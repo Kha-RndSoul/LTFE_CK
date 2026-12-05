@@ -11,35 +11,41 @@ const HomePage: React.FC = () => {
     const { data: newsList, loading, error } = useAPI<INews[]>(`${BASE_URL}/news`);
     const { data: categories } = useAPI<ICategory[]>(`${BASE_URL}/categories`);
 
+    const parentCategories = useMemo(() => {
+        if (!categories) return [];
+        return categories.filter((cat) => !cat.parentId);
+    }, [categories]);
+
     const categoryMap = useMemo(() => {
         const map: Record<string, string> = {};
-        categories?.forEach((cat) => {
+        parentCategories.forEach((cat) => {
             map[cat.id] = cat.name;
         });
         return map;
-    }, [categories]);
+    }, [parentCategories]);
 
-    // Sắp xếp bài viết mới nhất lên đầu
+    // Lấy các bài viết mới nhất của các danh mục cha
     const sortedNews = useMemo(() => {
-        if (!newsList) return [];
-        return [...newsList].sort(
-            (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
-        );
-    }, [newsList]);
+        if (!newsList || parentCategories.length === 0) return [];
+        const parentIds = new Set(parentCategories.map((cat) => cat.id));
+
+        return newsList
+            .filter((item) => parentIds.has(item.categoryId))
+            .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+    }, [newsList, parentCategories]);
 
     const featuredArticle = sortedNews[0];
-    const latestArticles = sortedNews.slice(1, 5);
+    const latestArticles = sortedNews.slice(1, 4);
 
-    // Hiển thị tin theo từng chuyên mục
     const categoryBlocks = useMemo(() => {
-        if (!categories || sortedNews.length === 0) return [];
-        return categories
+        if (parentCategories.length === 0 || sortedNews.length === 0) return [];
+        return parentCategories
             .map((cat) => ({
                 category: cat,
                 articles: sortedNews.filter((item) => item.categoryId === cat.id).slice(0, 3),
             }))
             .filter((block) => block.articles.length > 0);
-    }, [categories, sortedNews]);
+    }, [parentCategories, sortedNews]);
 
     return (
         <div className="home-layout">
