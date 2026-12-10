@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { IMatch } from '../../types';
 import useAPI from '../../hooks/useAPI';
 import { BASE_URL } from '../../services/api';
-import { getTeamBadge } from '../../utils/matchHistory';
+import TeamLogo from '../common/TeamLogo';
 import '../../assets/styles/MatchTickerBar.css';
 
 const formatKickoff = (kickoff: string): string => {
@@ -105,8 +105,6 @@ const MatchTickerBar: React.FC = () => {
                 onScroll={updateScrollState}
             >
                 {sortedMatches.map((match) => {
-                    const homeBadge = getTeamBadge(match.homeTeam);
-                    const awayBadge = getTeamBadge(match.awayTeam);
                     const showScore =
                         (match.status === 'live' || match.status === 'finished') &&
                         match.homeScore !== null &&
@@ -133,12 +131,7 @@ const MatchTickerBar: React.FC = () => {
 
                             <div className="match-ticker__team">
                                 <div className="match-ticker__team-info">
-                                    <span
-                                        className="match-ticker__crest"
-                                        style={{ backgroundColor: homeBadge.bg }}
-                                    >
-                                        {homeBadge.initials}
-                                    </span>
+                                    <TeamLogo team={match.homeTeam} />
                                     <span className="match-ticker__team-name">
                                         {match.homeTeam}
                                     </span>
@@ -150,12 +143,7 @@ const MatchTickerBar: React.FC = () => {
 
                             <div className="match-ticker__team">
                                 <div className="match-ticker__team-info">
-                                    <span
-                                        className="match-ticker__crest"
-                                        style={{ backgroundColor: awayBadge.bg }}
-                                    >
-                                        {awayBadge.initials}
-                                    </span>
+                                    <TeamLogo team={match.awayTeam} />
                                     <span className="match-ticker__team-name">
                                         {match.awayTeam}
                                     </span>

@@ -11,18 +11,18 @@ const LeagueTabs = ({ active, onChange }: Props) => {
     const ids = Object.keys(LEAGUE_NAMES);
 
     return (
-        <div className="league-tabs">
+        <select
+            className="league-select"
+            value={active}
+            onChange={(e) => onChange(e.target.value)}
+            aria-label="Chọn giải đấu"
+        >
             {ids.map((id) => (
-                <button
-                    key={id}
-                    type="button"
-                    onClick={() => onChange(id)}
-                    className={id === active ? "league-tabs__btn league-tabs__btn--active" : "league-tabs__btn"}
-                >
+                <option key={id} value={id}>
                     {LEAGUE_NAMES[id]}
-                </button>
+                </option>
             ))}
-        </div>
+        </select>
     );
 };
 

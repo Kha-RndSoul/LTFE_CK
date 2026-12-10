@@ -4,6 +4,7 @@ import LeagueTabs from "./LeagueTabs";
 import StandingsWidget from "../widgets/StandingsWidget";
 import MatchScheduleWidget from "../widgets/MatchScheduleWidget";
 import TopScorersWidget from "../widgets/TopScorersWidget";
+import FavoriteTeamsWidget from "../widgets/FavoriteTeamsWidget";
 
 interface Props {
     leagueId?: string;
@@ -24,6 +25,7 @@ const Sidebar = ({ leagueId = DEFAULT_LEAGUE_ID }: Props) => {
             <StandingsWidget leagueId={active} />
             <MatchScheduleWidget leagueId={active} />
             <TopScorersWidget leagueId={active} />
+            <FavoriteTeamsWidget key={active} leagueId={active} />
         </aside>
     );
 };
