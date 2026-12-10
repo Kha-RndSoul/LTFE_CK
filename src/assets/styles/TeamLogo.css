@@ -1,0 +1,11 @@
+.team-logo { width: 18px; height: 18px; flex-shrink: 0; object-fit: contain; }
+
+.team-logo--text {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 800;
+}
