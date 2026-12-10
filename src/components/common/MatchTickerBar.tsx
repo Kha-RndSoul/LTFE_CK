@@ -3,35 +3,8 @@ import { Link } from 'react-router-dom';
 import { IMatch } from '../../types';
 import useAPI from '../../hooks/useAPI';
 import { BASE_URL } from '../../services/api';
+import { getTeamBadge } from '../../utils/matchHistory';
 import '../../assets/styles/MatchTickerBar.css';
-
-const CREST_COLORS = [
-    '#008b3e',
-    '#dc2626',
-    '#2563eb',
-    '#d97706',
-    '#7c3aed',
-    '#0d9488',
-    '#be123c',
-    '#1d4ed8',
-];
-
-const getTeamBadge = (teamName: string) => {
-    const clean = teamName.trim();
-    const words = clean.split(/\s+/);
-    const initials =
-        words.length >= 2
-            ? `${words[0][0]}${words[words.length - 1][0]}`.toUpperCase()
-            : clean.slice(0, 2).toUpperCase();
-
-    let hash = 0;
-    for (let i = 0; i < clean.length; i++) {
-        hash = clean.charCodeAt(i) + ((hash << 5) - hash);
-    }
-    const bg = CREST_COLORS[Math.abs(hash) % CREST_COLORS.length];
-
-    return { initials, bg };
-};
 
 const formatKickoff = (kickoff: string): string => {
     const date = new Date(kickoff);
@@ -142,7 +115,7 @@ const MatchTickerBar: React.FC = () => {
                     return (
                         <Link
                             key={match.id}
-                            to={`/the-thao/${encodeURIComponent(match.leagueId)}`}
+                            to={`/tran-dau/${encodeURIComponent(match.id)}`}
                             className="match-ticker__item"
                         >
                             {match.status === 'live' ? (
