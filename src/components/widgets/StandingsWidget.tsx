@@ -1,8 +1,9 @@
 import React, { useMemo } from 'react';
-import { IStanding } from '../../types';
+import { IMatch, IStanding } from '../../types';
 import useAPI from '../../hooks/useAPI';
 import { BASE_URL } from '../../services/api';
 import { LEAGUE_NAMES } from '../../utils/leagues';
+import { getTeamRecentMatches, TeamRecentMatch } from '../../utils/matchHistory';
 import WidgetCard from './WidgetCard';
 import '../../assets/styles/StandingsWidget.css';
 
@@ -15,6 +16,7 @@ const FORM_LABEL: Record<string, string> = { W: 'Thắng', D: 'Hòa', L: 'Thua' 
 
 const StandingsWidget: React.FC<StandingsWidgetProps> = ({ leagueId, limit = 8 }) => {
     const { data, loading, error, refetch } = useAPI<IStanding[]>(`${BASE_URL}/standings?leagueId=${leagueId}`);
+    const { data: allMatches } = useAPI<IMatch[]>(`${BASE_URL}/matches`);
 
     // sap theo thu hang
     const standings = useMemo(() => {
@@ -25,16 +27,16 @@ const StandingsWidget: React.FC<StandingsWidgetProps> = ({ leagueId, limit = 8 }
     const leagueName = LEAGUE_NAMES[leagueId];
     const title = leagueName ? `Bảng xếp hạng - ${leagueName}` : 'Bảng xếp hạng';
 
-    // doi nao chua co du lieu phong do thi de trong
-    const renderForm = (form?: string) => {
-        if (!form) return null;
+    // tinh phong do 5 tran gan nhat tu lich su dau trong db.json
+    const renderForm = (recentMatches: TeamRecentMatch[]) => {
+        if (recentMatches.length === 0) return null;
         return (
             <span className="standings-widget__form">
-                {form.split('').map((r, i) => (
+                {recentMatches.map(({ match, outcome }) => (
                     <span
-                        key={i}
-                        className={`standings-widget__dot standings-widget__dot--${r.toLowerCase()}`}
-                        title={FORM_LABEL[r]}
+                        key={match.id}
+                        className={`standings-widget__dot standings-widget__dot--${outcome.toLowerCase()}`}
+                        title={`${FORM_LABEL[outcome]} (${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam})`}
                     />
                 ))}
             </span>
@@ -71,17 +73,20 @@ const StandingsWidget: React.FC<StandingsWidgetProps> = ({ leagueId, limit = 8 }
                 </tr>
                 </thead>
                 <tbody>
-                {standings.map((row) => (
-                    <tr key={row.id}>
-                        <td className="standings-widget__pos">{row.position}</td>
-                        <td className="standings-widget__team">{row.team}</td>
-                        <td>{row.played}</td>
-                        {/* them dau + cho hieu so duong */}
-                        <td>{row.goalDifference > 0 ? '+' + row.goalDifference : row.goalDifference}</td>
-                        <td className="standings-widget__points">{row.points}</td>
-                        <td>{renderForm(row.form)}</td>
-                    </tr>
-                ))}
+                {standings.map((row) => {
+                    const recentForm = getTeamRecentMatches(allMatches || [], row.team, 5, leagueId);
+                    return (
+                        <tr key={row.id}>
+                            <td className="standings-widget__pos">{row.position}</td>
+                            <td className="standings-widget__team">{row.team}</td>
+                            <td>{row.played}</td>
+                            {/* them dau + cho hieu so duong */}
+                            <td>{row.goalDifference > 0 ? '+' + row.goalDifference : row.goalDifference}</td>
+                            <td className="standings-widget__points">{row.points}</td>
+                            <td>{renderForm(recentForm)}</td>
+                        </tr>
+                    );
+                })}
                 </tbody>
             </table>
         );
