@@ -1,4 +1,5 @@
 import { LEAGUE_NAMES } from "../../utils/leagues";
+import "../../assets/styles/LeagueTabs.css";
 
 interface Props {
     active: string;
@@ -10,20 +11,13 @@ const LeagueTabs = ({ active, onChange }: Props) => {
     const ids = Object.keys(LEAGUE_NAMES);
 
     return (
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10 }}>
+        <div className="league-tabs">
             {ids.map((id) => (
                 <button
                     key={id}
+                    type="button"
                     onClick={() => onChange(id)}
-                    style={{
-                        padding: "4px 8px",
-                        fontSize: 12,
-                        cursor: "pointer",
-                        border: "1px solid #ccc",
-                        borderRadius: 4,
-                        background: id === active ? "#0a7d32" : "#fff",
-                        color: id === active ? "#fff" : "#333",
-                    }}
+                    className={id === active ? "league-tabs__btn league-tabs__btn--active" : "league-tabs__btn"}
                 >
                     {LEAGUE_NAMES[id]}
                 </button>

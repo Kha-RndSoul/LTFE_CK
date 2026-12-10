@@ -1,0 +1,15 @@
+.league-tabs { display: flex;
+    flex-wrap: wrap; gap: 6px;
+    margin-bottom: 10px; }
+.league-tabs__btn {
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    color: #333;
+}
+.league-tabs__btn--active {
+    background: #0a7d32;
+    color: #fff; }

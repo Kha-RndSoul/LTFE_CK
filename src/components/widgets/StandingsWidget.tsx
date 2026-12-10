@@ -1,6 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import React, { useMemo } from 'react';
 import { IStanding } from '../../types';
-import { getStandings } from '../../services/api';
+import useAPI from '../../hooks/useAPI';
+import { BASE_URL } from '../../services/api';
 import { LEAGUE_NAMES } from '../../utils/leagues';
 import WidgetCard from './WidgetCard';
 import '../../assets/styles/StandingsWidget.css';
@@ -13,34 +14,13 @@ interface StandingsWidgetProps {
 const FORM_LABEL: Record<string, string> = { W: 'Thắng', D: 'Hòa', L: 'Thua' };
 
 const StandingsWidget: React.FC<StandingsWidgetProps> = ({ leagueId, limit = 8 }) => {
-    const [standings, setStandings] = useState<IStanding[]>([]);
-    const [loading, setLoading] = useState<boolean>(true);
-    const [error, setError] = useState<boolean>(false);
-    const [retryKey, setRetryKey] = useState<number>(0); 
+    const { data, loading, error, refetch } = useAPI<IStanding[]>(`${BASE_URL}/standings?leagueId=${leagueId}`);
 
-    useEffect(() => {
-        let isCancelled = false;
-
-        const fetchStandings = async () => {
-            setLoading(true);
-            setError(false);
-            try {
-                const data = await getStandings(leagueId);
-                if (!isCancelled) setStandings(data);
-            } catch (err) {
-                if (isCancelled) return;
-                console.error('Loi tai bang xep hang:', err);
-                setError(true);
-            } finally {
-                if (!isCancelled) setLoading(false);
-            }
-        };
-        fetchStandings();
-
-        return () => {
-            isCancelled = true;
-        };
-    }, [leagueId, retryKey]);
+    // sap theo thu hang
+    const standings = useMemo(() => {
+        if (!data) return [];
+        return [...data].sort((a, b) => a.position - b.position).slice(0, limit);
+    }, [data, limit]);
 
     const leagueName = LEAGUE_NAMES[leagueId];
     const title = leagueName ? `Bảng xếp hạng - ${leagueName}` : 'Bảng xếp hạng';
@@ -70,11 +50,7 @@ const StandingsWidget: React.FC<StandingsWidgetProps> = ({ leagueId, limit = 8 }
                     <p className="standings-widget__msg standings-widget__msg--error">
                         Không tải được bảng xếp hạng.
                     </p>
-                    <button
-                        type="button"
-                        className="standings-widget__retry"
-                        onClick={() => setRetryKey((k) => k + 1)}
-                    >
+                    <button type="button" className="standings-widget__retry" onClick={refetch}>
                         Thử lại
                     </button>
                 </div>
@@ -95,7 +71,7 @@ const StandingsWidget: React.FC<StandingsWidgetProps> = ({ leagueId, limit = 8 }
                 </tr>
                 </thead>
                 <tbody>
-                {standings.slice(0, limit).map((row) => (
+                {standings.map((row) => (
                     <tr key={row.id}>
                         <td className="standings-widget__pos">{row.position}</td>
                         <td className="standings-widget__team">{row.team}</td>
