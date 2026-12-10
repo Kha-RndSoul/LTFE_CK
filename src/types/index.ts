@@ -22,6 +22,10 @@ export interface IStanding {
     position: number;
     played: number; // so tran da dau
     goalDifference: number; // hieu so ban thang
+    won?: number;
+    drawn?: number;
+    lost?: number;
+    form?: string; // 5 tran gan nhat, W thang / D hoa / L thua
 }
 
 export type MatchStatus = 'scheduled' | 'live' | 'finished';

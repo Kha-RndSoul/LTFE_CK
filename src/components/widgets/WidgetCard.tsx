@@ -1,4 +1,5 @@
 import React from 'react';
+import '../../assets/styles/WidgetCard.css';
 
 interface WidgetCardProps {
     title: string;
@@ -7,10 +8,8 @@ interface WidgetCardProps {
 
 const WidgetCard: React.FC<WidgetCardProps> = ({ title, children }) => {
     return (
-        <div style={{ border: '1px solid #ddd', borderRadius: '8px', padding: '15px' }}>
-            <h3 style={{ color: '#00285e', borderBottom: '1px solid #eee', paddingBottom: '10px', marginTop: 0 }}>
-                {title}
-            </h3>
+        <div className="widget-card">
+            <h3 className="widget-card__title">{title}</h3>
             {children}
         </div>
     );

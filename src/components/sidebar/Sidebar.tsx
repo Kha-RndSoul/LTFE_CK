@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import { DEFAULT_LEAGUE_ID } from "../../utils/leagues";
 import LeagueTabs from "./LeagueTabs";
-import StandingsWidget from "./StandingsWidget";
-import MatchScheduleWidget from "./MatchScheduleWidget";
+import StandingsWidget from "../widgets/StandingsWidget";
+import MatchScheduleWidget from "../widgets/MatchScheduleWidget";
+import TopScorersWidget from "../widgets/TopScorersWidget";
 
 interface Props {
     leagueId?: string;
@@ -22,7 +23,7 @@ const Sidebar = ({ leagueId = DEFAULT_LEAGUE_ID }: Props) => {
             <LeagueTabs active={active} onChange={setActive} />
             <StandingsWidget leagueId={active} />
             <MatchScheduleWidget leagueId={active} />
-            {/* neu da co TopScorersWidget thi giu lai o day, truyen leagueId={active} */}
+            <TopScorersWidget leagueId={active} />
         </aside>
     );
 };

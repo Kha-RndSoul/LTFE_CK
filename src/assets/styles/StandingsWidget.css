@@ -1,0 +1,30 @@
+.standings-widget__msg { color: #666; }
+.standings-widget__msg--error { color: red; margin-top: 0; }
+
+.standings-widget__retry {
+    padding: 6px 14px;
+    border: 1px solid #00285e;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #00285e;
+    cursor: pointer;
+}
+.standings-widget__retry:hover { background-color: #00285e; color: #fff; }
+
+.standings-widget__table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.standings-widget__table th,
+.standings-widget__table td { padding: 6px 4px; text-align: center; }
+.standings-widget__table thead tr { color: #888; font-size: 12px; border-bottom: 1px solid #eee; }
+.standings-widget__table tbody tr { border-bottom: 1px solid #f3f3f3; }
+.standings-widget__table .standings-widget__team { text-align: left; }
+.standings-widget__pos { font-weight: bold; color: #00285e; }
+.standings-widget__points { font-weight: bold; }
+
+/* phong do: moi tran 1 cham mau */
+.standings-widget__form { display: inline-flex; gap: 3px; }
+.standings-widget__dot { width: 12px; height: 12px; border-radius: 50%; }
+.standings-widget__dot--w { background-color: #008b3e; }
+.standings-widget__dot--d {
+    background-color: #9ca3af;
+}
+.standings-widget__dot--l { background-color: #dc2626; }

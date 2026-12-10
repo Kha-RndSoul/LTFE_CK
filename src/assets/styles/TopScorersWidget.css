@@ -1,0 +1,22 @@
+.scorers-widget__msg {
+    color: #666; }
+.scorers-widget__msg--error {
+    color: red; }
+.scorers-widget__table {
+    width: 100%; border-collapse: collapse; font-size: 14px; }
+.scorers-widget__table th,
+.scorers-widget__table td {
+    padding: 6px 4px; text-align: center; }
+.scorers-widget__table thead tr {
+    color: #888; font-size: 12px;
+    border-bottom: 1px solid #eee; }
+.scorers-widget__table tbody tr {
+    border-bottom: 1px solid #f3f3f3; }
+.scorers-widget__table .scorers-widget__player {
+    text-align: left; }
+.scorers-widget__team {
+    font-size: 12px; color: #888; }
+.scorers-widget__pos {
+    font-weight: bold; color: #00285e; }
+.scorers-widget__goals {
+    font-weight: bold; }
