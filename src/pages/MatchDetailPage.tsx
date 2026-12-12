@@ -5,8 +5,9 @@ import useAPI from '../hooks/useAPI';
 import { BASE_URL } from '../services/api';
 import { LEAGUE_NAMES } from '../utils/leagues';
 import { formatMatchTime } from '../utils/helpers';
-import { getTeamBadge, getTeamRecentMatches, TeamRecentMatch } from '../utils/matchHistory';
+import { getTeamRecentMatches, TeamRecentMatch } from '../utils/matchHistory';
 import RequestState from '../components/common/RequestState';
+import TeamLogo from '../components/common/TeamLogo';
 import '../assets/styles/MatchDetailPage.css';
 
 const formatBannerDateTime = (iso: string): string => {
@@ -55,8 +56,6 @@ const MatchDetailPage: React.FC = () => {
     if (!match) return <RequestState kind="not-found" />;
 
     const leagueName = LEAGUE_NAMES[match.leagueId] || match.leagueId;
-    const homeBadge = getTeamBadge(match.homeTeam);
-    const awayBadge = getTeamBadge(match.awayTeam);
     const formattedClock = formatMatchTime(match.kickoff).replace(':', ' : ');
 
     const renderTeamHistoryColumn = (teamName: string, history: TeamRecentMatch[]) => (
@@ -76,49 +75,35 @@ const MatchDetailPage: React.FC = () => {
             {history.length === 0 ? (
                 <p className="match-detail__empty">Chưa có dữ liệu 5 trận gần nhất.</p>
             ) : (
-                history.map(({ match: item }) => {
-                    const hBadge = getTeamBadge(item.homeTeam);
-                    const aBadge = getTeamBadge(item.awayTeam);
-                    return (
-                        <Link
-                            key={item.id}
-                            to={`/tran-dau/${encodeURIComponent(item.id)}`}
-                            className="match-detail__history-row"
+                history.map(({ match: item }) => (
+                    <Link
+                        key={item.id}
+                        to={`/tran-dau/${encodeURIComponent(item.id)}`}
+                        className="match-detail__history-row"
+                    >
+                        <div
+                            className={`match-detail__history-team match-detail__history-team--left ${
+                                item.homeTeam === teamName ? 'match-detail__history-team--focus' : ''
+                            }`}
                         >
-                            <div
-                                className={`match-detail__history-team match-detail__history-team--left ${
-                                    item.homeTeam === teamName ? 'match-detail__history-team--focus' : ''
-                                }`}
-                            >
-                                <span
-                                    className="match-detail__mini-crest"
-                                    style={{ backgroundColor: hBadge.bg }}
-                                >
-                                    {hBadge.initials}
-                                </span>
-                                <span className="match-detail__history-name">{item.homeTeam}</span>
-                            </div>
+                            <TeamLogo team={item.homeTeam} />
+                            <span className="match-detail__history-name">{item.homeTeam}</span>
+                        </div>
 
-                            <span className="match-detail__score-pill">
-                                {item.homeScore} - {item.awayScore}
-                            </span>
+                        <span className="match-detail__score-pill">
+                            {item.homeScore} - {item.awayScore}
+                        </span>
 
-                            <div
-                                className={`match-detail__history-team match-detail__history-team--right ${
-                                    item.awayTeam === teamName ? 'match-detail__history-team--focus' : ''
-                                }`}
-                            >
-                                <span className="match-detail__history-name">{item.awayTeam}</span>
-                                <span
-                                    className="match-detail__mini-crest"
-                                    style={{ backgroundColor: aBadge.bg }}
-                                >
-                                    {aBadge.initials}
-                                </span>
-                            </div>
-                        </Link>
-                    );
-                })
+                        <div
+                            className={`match-detail__history-team match-detail__history-team--right ${
+                                item.awayTeam === teamName ? 'match-detail__history-team--focus' : ''
+                            }`}
+                        >
+                            <span className="match-detail__history-name">{item.awayTeam}</span>
+                            <TeamLogo team={item.awayTeam} />
+                        </div>
+                    </Link>
+                ))
             )}
         </div>
     );
@@ -146,12 +131,7 @@ const MatchDetailPage: React.FC = () => {
                 <div className="match-detail__scoreboard">
                     <div className="match-detail__team match-detail__team--home">
                         <span className="match-detail__team-name">{match.homeTeam}</span>
-                        <span
-                            className="match-detail__team-crest"
-                            style={{ backgroundColor: homeBadge.bg }}
-                        >
-                            {homeBadge.initials}
-                        </span>
+                        <TeamLogo team={match.homeTeam} />
                     </div>
 
                     <div className="match-detail__center">
@@ -174,12 +154,7 @@ const MatchDetailPage: React.FC = () => {
                     </div>
 
                     <div className="match-detail__team match-detail__team--away">
-                        <span
-                            className="match-detail__team-crest"
-                            style={{ backgroundColor: awayBadge.bg }}
-                        >
-                            {awayBadge.initials}
-                        </span>
+                        <TeamLogo team={match.awayTeam} />
                         <span className="match-detail__team-name">{match.awayTeam}</span>
                     </div>
                 </div>
