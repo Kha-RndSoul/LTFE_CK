@@ -23,6 +23,8 @@
   cursor: pointer;
 }
 .football-search-form button:hover { background: #10532b; }
+.football-search-form input[aria-invalid="true"] { border-color: #b42318; }
+.football-search-form__error { margin: 6px 0 0; color: #b42318; font-size: 13px; }
 .football-search-form input:focus-visible,
 .football-search-form button:focus-visible { outline: 2px solid #176b39; outline-offset: 3px; }
 @media (max-width: 380px) { .football-search-form__row { flex-direction: column; } }

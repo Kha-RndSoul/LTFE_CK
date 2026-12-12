@@ -15,13 +15,13 @@ function normalize(text: string) {
 
 function SearchPage() {
     const [params, setParams] = useSearchParams();
-    const keyword = params.get('q') || '';
-    const { data: news, loading, error, refetch } = useAPI<INews[]>(`${BASE_URL}/news`);
-    const { data: categories } = useAPI<ICategory[]>(`${BASE_URL}/categories`);
+    const keyword = (params.get('q') || '').trim();
+    const { data: news, loading, error, refetch } = useAPI<INews[]>(keyword ? `${BASE_URL}/news` : null);
+    const { data: categories } = useAPI<ICategory[]>(keyword ? `${BASE_URL}/categories` : null);
     const categoryName = (id: string) => categories?.find((cat) => cat.id === id)?.name || id;
-    const results = (news || []).filter((item) =>
+    const results = keyword ? (news || []).filter((item) =>
         normalize(`${item.title} ${item.summary} ${categoryName(item.categoryId)}`).includes(normalize(keyword))
-    );
+    ) : [];
 
     return (
         <section className="football-search">
@@ -30,12 +30,12 @@ function SearchPage() {
             </nav>
             <h1>Tìm kiếm tin bóng đá</h1>
             <SearchForm initialKeyword={keyword} onSearch={(q) => setParams(q ? { q } : {})} />
-            {loading ? <RequestState kind="loading" /> : error ? (
+            {!keyword ? <p className="football-search__empty">Vui lòng nhập từ khóa để tìm kiếm.</p> : loading ? <RequestState kind="loading" /> : error ? (
                 <RequestState kind="error" onRetry={refetch} />
             ) : (
                 <>
                     <p className="football-search__count" role="status">
-                        {keyword.trim() ? `Tìm thấy ${results.length} bài viết cho “${keyword}”` : `Tất cả ${results.length} bài viết`}
+                        Tìm thấy {results.length} bài viết cho “{keyword}”
                     </p>
                     {results.map((article) => (
                         <NewsCard key={article.id} article={article} categoryName={categoryName(article.categoryId)} />
