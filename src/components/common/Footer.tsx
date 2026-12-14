@@ -7,6 +7,7 @@ import '../../assets/styles/Footer.css';
 
 const Footer: React.FC = () => {
     const { data: categories } = useAPI<ICategory[]>(`${BASE_URL}/categories`);
+    const parentCategories = categories?.filter((cat) => !cat.parentId);
 
     const scrollToTop = () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -18,7 +19,7 @@ const Footer: React.FC = () => {
                 <div className="site-footer__container">
                     <div>
                         <Link to="/" onClick={scrollToTop} className="site-footer__logo">
-                            BONGDA24H
+                            DPKSPORT
                         </Link>
                         <p className="site-footer__desc">
                             Chuyên trang cập nhật tin tức bóng đá trong nước và quốc tế 24/7.
@@ -39,7 +40,7 @@ const Footer: React.FC = () => {
                                     › Trang chủ
                                 </Link>
                             </li>
-                            {categories?.map((cat) => (
+                            {parentCategories?.map((cat) => (
                                 <li key={cat.id}>
                                     <Link
                                         to={`/the-thao/${cat.id}`}
