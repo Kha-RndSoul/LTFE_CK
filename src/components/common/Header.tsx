@@ -39,7 +39,7 @@ const Header: React.FC = () => {
 
                 <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '20px' }}>
                     <Link to="/" style={{ color: '#008b3e', textDecoration: 'none', fontSize: '2rem', fontWeight: '900', fontStyle: 'italic' }}>
-                        BONGDA24H
+                        DPKSPORT
                     </Link>
                     <span style={{ color: '#666', borderLeft: '1px solid #ddd', paddingLeft: '20px' }}>
                         {getCurrentDate()}
