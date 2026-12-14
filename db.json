@@ -236,10 +236,10 @@
     {
       "id": "16",
       "categoryId": "viet-nam",
-      "title": "V-League: vòng đấu cuối tuần nhiều bất ngờ",
-      "summary": "Đội dẫn đầu bất ngờ để thua trên sân nhà...",
-      "content": "Đội dẫn đầu bất ngờ để thua trên sân nhà...",
-      "imageUrl": "https://placehold.co/600x400/png",
+      "title": "Bóng đá Việt Nam: quan sát vai trò tiền vệ trung tâm",
+      "summary": "Vai trò nhận bóng, hỗ trợ đồng đội và bảo vệ khoảng trống trước hàng thủ của tiền vệ trung tâm.",
+      "content": "Khi đội nhà triển khai bóng, tiền vệ trung tâm cần tìm vị trí có thể nhận đường chuyền từ hậu vệ. Việc đứng quá gần người đang giữ bóng khiến đối thủ dễ áp sát cả hai. Khoảng cách phù hợp sẽ tạo thêm thời gian quan sát và xử lý.\n\nTrước khi nhận bóng, cầu thủ nên quan sát phía sau và hai bên. Nếu có khoảng trống, họ có thể xoay người đưa bóng lên phía trước. Nếu bị theo sát, một đường chuyền đơn giản về đồng đội có thể giúp cả đội tiếp tục giữ bóng.\n\nKhi đội nhà mất bóng, vị trí của tiền vệ trung tâm cũng rất quan trọng. Lao ra biên quá sớm có thể để hở khu vực trước hai trung vệ. Cầu thủ cần phối hợp với người gần nhất để vừa gây sức ép, vừa bảo vệ hướng tiến bóng nguy hiểm.\n\nNgười xem có thể đánh giá vai trò này qua cách cầu thủ hỗ trợ đồng đội trước và sau mỗi đường chuyền. Số lần chạm bóng hoặc một pha kiến tạo chỉ phản ánh một phần; khả năng giữ vị trí và tạo lựa chọn chuyền cũng cần được quan sát.",
+      "imageUrl": "/images/news/my-dinh.jpg",
       "publishedAt": "2026-11-09T12:00:00Z"
     },
     {
@@ -281,19 +281,19 @@
     {
       "id": "21",
       "categoryId": "viet-nam",
-      "title": "Bóng đá Việt Nam: Các CLB chuẩn bị cho giai đoạn lượt về",
-      "summary": "Nhiều đội bóng tăng cường lực lượng để cạnh tranh ngôi đầu...",
-      "content": "Các CLB V-League bắt đầu lên kế hoạch tập huấn và bổ sung nhân sự cho giai đoạn lượt về của mùa giải.",
-      "imageUrl": "https://placehold.co/600x400/png",
+      "title": "Các CLB Việt Nam cần gì khi xoay tua đội hình?",
+      "summary": "Phân bổ thời gian thi đấu cần cân nhắc thể lực, vai trò chiến thuật và sự ăn ý giữa các cầu thủ.",
+      "content": "Xoay tua đội hình không chỉ là thay một cầu thủ đá chính bằng một người dự bị. Với các câu lạc bộ Việt Nam, đây còn là bài toán giữ sự phối hợp giữa những vị trí thường xuyên hỗ trợ nhau, từ cặp trung vệ đến tuyến giữa và hai cánh.\n\nCầu thủ mới vào sân cần hiểu rõ nhiệm vụ của mình. Một tiền vệ có thể được yêu cầu giữ vị trí nhiều hơn, trong khi cầu thủ chạy cánh phải hỗ trợ hậu vệ. Nếu vai trò không rõ, đội hình dễ mất cân bằng dù từng người vẫn có thể lực tốt.\n\nThời điểm thay người cũng ảnh hưởng đến nhịp trận đấu. Thay nhiều vị trí cùng lúc có thể tạo thêm năng lượng, nhưng cần tính đến việc các cầu thủ có đủ thời gian làm quen với cách di chuyển của nhau hay không.\n\nĐánh giá xoay tua vì vậy nên nhìn vào cả cách đội bóng giữ cự ly và tổ chức lên bóng. Số phút thi đấu là một dữ kiện, còn sự phối hợp sau mỗi thay đổi mới cho thấy đội có duy trì được cách chơi đã chuẩn bị hay không.",
+      "imageUrl": "/images/news/football.jpg",
       "publishedAt": "2026-11-20T07:30:00Z"
     },
     {
       "id": "22",
       "categoryId": "viet-nam",
-      "title": "Bóng đá trẻ Việt Nam: Giải U21 khởi tranh với nhiều gương mặt mới",
-      "summary": "Các đội bóng đưa về nhiều tài năng trẻ từ lò đào tạo...",
-      "content": "Giải đấu năm nay quy tụ nhiều cầu thủ trẻ được kỳ vọng sẽ bổ sung lực lượng cho các đội tuyển quốc gia.",
-      "imageUrl": "https://placehold.co/600x400/png",
+      "title": "Bóng đá trẻ Việt Nam: tạo cơ hội thi đấu cho cầu thủ mới",
+      "summary": "Cơ hội ra sân cần đi cùng nhiệm vụ rõ ràng và thời gian thích nghi để cầu thủ trẻ phát triển từng bước.",
+      "content": "Đưa cầu thủ trẻ vào thi đấu là một phần quan trọng của quá trình phát triển đội bóng. Tuy nhiên, cơ hội sẽ có ý nghĩa hơn khi cầu thủ biết mình cần làm gì, đang được đánh giá ở điểm nào và có thể học hỏi từ ai trên sân.\n\nMột nhiệm vụ vừa sức giúp cầu thủ mới dễ hòa nhập. Chẳng hạn, tiền vệ có thể bắt đầu bằng việc giữ cự ly, hỗ trợ đường chuyền ngắn và bọc lót. Sau khi quen nhịp thi đấu, họ mới có điều kiện thể hiện nhiều hơn khả năng xử lý bóng.\n\nSai sót cần được xem trong bối cảnh cụ thể. Một đường chuyền hỏng có thể xuất phát từ áp lực đối phương hoặc thiếu lựa chọn hỗ trợ. Việc chỉ nhìn vào pha bóng cuối cùng dễ bỏ qua những điều cầu thủ trẻ đang làm đúng trước đó.\n\nỞ các trận đấu trẻ, người xem có thể chú ý cách cầu thủ phản ứng sau một sai lầm. Tiếp tục tìm vị trí nhận bóng, giao tiếp với đồng đội và làm lại nhiệm vụ là những dấu hiệu đáng quan sát bên cạnh bàn thắng hay các pha đi bóng nổi bật.",
+      "imageUrl": "/images/news/football.jpg",
       "publishedAt": "2026-12-02T08:45:00Z"
     },
     {
