@@ -425,7 +425,7 @@
     {
       "id": "37",
       "categoryId": "europa-league",
-      "title": "Europa League: Roma và Lyon tranh vị trí top 4",
+      "title": "Europa League: AS Roma và Lyon tranh vị trí top 4",
       "summary": "Hai đội cạnh tranh quyết liệt để giành suất đi tiếp...",
       "content": "Cuộc đối đầu giữa hai đội hứa hẹn quyết định cục diện cuộc đua ở lượt đấu tới.",
       "imageUrl": "https://placehold.co/600x400/png",
@@ -874,7 +874,7 @@
     {
       "id": "16",
       "leagueId": "tay-ban-nha",
-      "team": "Betis",
+      "team": "Real Betis",
       "points": 16,
       "position": 8,
       "played": 12,
@@ -952,7 +952,7 @@
     {
       "id": "22",
       "leagueId": "y",
-      "team": "Roma",
+      "team": "AS Roma",
       "points": 20,
       "position": 6,
       "played": 12,
@@ -1797,7 +1797,7 @@
       "awayTeam": "Arsenal",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-12T12:30:00Z",
+      "kickoff": "2026-12-22T12:30:00Z",
       "status": "scheduled"
     },
     {
@@ -1807,7 +1807,7 @@
       "awayTeam": "Newcastle",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-13T15:00:00Z",
+      "kickoff": "2026-12-23T15:00:00Z",
       "status": "scheduled"
     },
     {
@@ -1817,7 +1817,7 @@
       "awayTeam": "Man City",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-19T13:00:00Z",
+      "kickoff": "2026-12-29T13:00:00Z",
       "status": "scheduled"
     },
     {
@@ -1857,17 +1857,17 @@
       "awayTeam": "Girona",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-12T12:30:00Z",
+      "kickoff": "2026-12-22T12:30:00Z",
       "status": "scheduled"
     },
     {
       "id": "10",
       "leagueId": "tay-ban-nha",
       "homeTeam": "Barcelona",
-      "awayTeam": "Betis",
+      "awayTeam": "Real Betis",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-13T15:00:00Z",
+      "kickoff": "2026-12-23T15:00:00Z",
       "status": "scheduled"
     },
     {
@@ -1877,7 +1877,7 @@
       "awayTeam": "Atletico Madrid",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-19T13:00:00Z",
+      "kickoff": "2026-12-29T13:00:00Z",
       "status": "scheduled"
     },
     {
@@ -1904,7 +1904,7 @@
       "id": "14",
       "leagueId": "y",
       "homeTeam": "Napoli",
-      "awayTeam": "Roma",
+      "awayTeam": "AS Roma",
       "homeScore": 1,
       "awayScore": 0,
       "kickoff": "2026-11-08T14:00:00Z",
@@ -1917,7 +1917,7 @@
       "awayTeam": "Inter",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-12T12:30:00Z",
+      "kickoff": "2026-12-22T12:30:00Z",
       "status": "scheduled"
     },
     {
@@ -1927,7 +1927,7 @@
       "awayTeam": "Napoli",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-13T15:00:00Z",
+      "kickoff": "2026-12-23T15:00:00Z",
       "status": "scheduled"
     },
     {
@@ -1937,13 +1937,13 @@
       "awayTeam": "AC Milan",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-19T13:00:00Z",
+      "kickoff": "2026-12-29T13:00:00Z",
       "status": "scheduled"
     },
     {
       "id": "18",
       "leagueId": "y",
-      "homeTeam": "Roma",
+      "homeTeam": "AS Roma",
       "awayTeam": "Fiorentina",
       "homeScore": null,
       "awayScore": null,
@@ -1977,7 +1977,7 @@
       "awayTeam": "PSG",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-12T12:30:00Z",
+      "kickoff": "2026-12-22T12:30:00Z",
       "status": "scheduled"
     },
     {
@@ -1987,7 +1987,7 @@
       "awayTeam": "Nice",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-13T15:00:00Z",
+      "kickoff": "2026-12-23T15:00:00Z",
       "status": "scheduled"
     },
     {
@@ -1997,7 +1997,7 @@
       "awayTeam": "Marseille",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-19T13:00:00Z",
+      "kickoff": "2026-12-29T13:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2037,7 +2037,7 @@
       "awayTeam": "Bayern Munich",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-12T12:30:00Z",
+      "kickoff": "2026-12-22T12:30:00Z",
       "status": "scheduled"
     },
     {
@@ -2047,7 +2047,7 @@
       "awayTeam": "Dortmund",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-13T15:00:00Z",
+      "kickoff": "2026-12-23T15:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2057,7 +2057,7 @@
       "awayTeam": "Freiburg",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-19T13:00:00Z",
+      "kickoff": "2026-12-29T13:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2097,7 +2097,7 @@
       "awayTeam": "Barcelona",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-09T12:30:00Z",
+      "kickoff": "2026-12-29T12:30:00Z",
       "status": "scheduled"
     },
     {
@@ -2107,7 +2107,7 @@
       "awayTeam": "Man City",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-10T15:00:00Z",
+      "kickoff": "2026-12-20T15:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2117,7 +2117,7 @@
       "awayTeam": "Real Madrid",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-16T13:00:00Z",
+      "kickoff": "2026-12-26T13:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2127,7 +2127,7 @@
       "awayTeam": "Arsenal",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-17T14:30:00Z",
+      "kickoff": "2026-12-27T14:30:00Z",
       "status": "scheduled"
     },
     {
@@ -2157,7 +2157,7 @@
       "awayTeam": "Công an Hà Nội",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-11T11:00:00Z",
+      "kickoff": "2026-12-21T11:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2167,7 +2167,7 @@
       "awayTeam": "Thanh Hóa",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-13T13:00:00Z",
+      "kickoff": "2026-12-23T13:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2177,7 +2177,7 @@
       "awayTeam": "Thể Công Viettel",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-18T11:00:00Z",
+      "kickoff": "2026-12-28T11:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2217,7 +2217,7 @@
       "awayTeam": "FC Porto",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-10T17:45:00Z",
+      "kickoff": "2026-12-20T17:45:00Z",
       "status": "scheduled"
     },
     {
@@ -2227,7 +2227,7 @@
       "awayTeam": "Aston Villa",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-10T17:45:00Z",
+      "kickoff": "2026-12-20T17:45:00Z",
       "status": "scheduled"
     },
     {
@@ -2237,7 +2237,7 @@
       "awayTeam": "Real Betis",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-17T20:00:00Z",
+      "kickoff": "2026-12-27T20:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2247,7 +2247,7 @@
       "awayTeam": "AS Roma",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-17T20:00:00Z",
+      "kickoff": "2026-12-27T20:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2277,7 +2277,7 @@
       "awayTeam": "Fiorentina",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-10T17:45:00Z",
+      "kickoff": "2026-12-20T17:45:00Z",
       "status": "scheduled"
     },
     {
@@ -2287,7 +2287,7 @@
       "awayTeam": "Crystal Palace",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-10T17:45:00Z",
+      "kickoff": "2026-12-20T17:45:00Z",
       "status": "scheduled"
     },
     {
@@ -2297,7 +2297,7 @@
       "awayTeam": "AZ Alkmaar",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-17T20:00:00Z",
+      "kickoff": "2026-12-27T20:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2307,7 +2307,7 @@
       "awayTeam": "Strasbourg",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-17T20:00:00Z",
+      "kickoff": "2026-12-27T20:00:00Z",
       "status": "scheduled"
     },
     {
@@ -2504,7 +2504,7 @@
       "id": "74",
       "leagueId": "tay-ban-nha",
       "homeTeam": "Girona",
-      "awayTeam": "Betis",
+      "awayTeam": "Real Betis",
       "homeScore": 2,
       "awayScore": 1,
       "kickoff": "2026-11-08T19:30:00Z",
@@ -2544,7 +2544,7 @@
       "id": "78",
       "leagueId": "tay-ban-nha",
       "homeTeam": "Athletic Bilbao",
-      "awayTeam": "Betis",
+      "awayTeam": "Real Betis",
       "homeScore": 1,
       "awayScore": 0,
       "kickoff": "2026-11-02T18:00:00Z",
@@ -2573,7 +2573,7 @@
     {
       "id": "81",
       "leagueId": "tay-ban-nha",
-      "homeTeam": "Betis",
+      "homeTeam": "Real Betis",
       "awayTeam": "Real Sociedad",
       "homeScore": 1,
       "awayScore": 1,
@@ -2624,7 +2624,7 @@
       "id": "86",
       "leagueId": "tay-ban-nha",
       "homeTeam": "Real Madrid",
-      "awayTeam": "Betis",
+      "awayTeam": "Real Betis",
       "homeScore": 4,
       "awayScore": 1,
       "kickoff": "2026-10-19T18:00:00Z",
@@ -2653,7 +2653,7 @@
     {
       "id": "89",
       "leagueId": "tay-ban-nha",
-      "homeTeam": "Betis",
+      "homeTeam": "Real Betis",
       "awayTeam": "Villarreal",
       "homeScore": 2,
       "awayScore": 2,
@@ -2703,7 +2703,7 @@
     {
       "id": "94",
       "leagueId": "y",
-      "homeTeam": "Roma",
+      "homeTeam": "AS Roma",
       "awayTeam": "AC Milan",
       "homeScore": 1,
       "awayScore": 2,
@@ -2733,7 +2733,7 @@
     {
       "id": "97",
       "leagueId": "y",
-      "homeTeam": "Roma",
+      "homeTeam": "AS Roma",
       "awayTeam": "Inter",
       "homeScore": 0,
       "awayScore": 2,
@@ -2793,7 +2793,7 @@
     {
       "id": "103",
       "leagueId": "y",
-      "homeTeam": "Roma",
+      "homeTeam": "AS Roma",
       "awayTeam": "Lazio",
       "homeScore": 1,
       "awayScore": 1,
@@ -2834,7 +2834,7 @@
       "id": "107",
       "leagueId": "y",
       "homeTeam": "Fiorentina",
-      "awayTeam": "Roma",
+      "awayTeam": "AS Roma",
       "homeScore": 2,
       "awayScore": 1,
       "kickoff": "2026-10-05T14:00:00Z",
@@ -4197,7 +4197,7 @@
       "awayTeam": "Hải Phòng",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-16T11:00:00Z",
+      "kickoff": "2026-12-26T11:00:00Z",
       "status": "scheduled"
     },
     {
@@ -4207,7 +4207,7 @@
       "awayTeam": "Thanh Hóa",
       "homeScore": null,
       "awayScore": null,
-      "kickoff": "2026-12-17T11:00:00Z",
+      "kickoff": "2026-12-27T11:00:00Z",
       "status": "scheduled"
     },
     {
@@ -4324,7 +4324,7 @@
       "id": "256",
       "leagueId": "y",
       "homeTeam": "AC Milan",
-      "awayTeam": "Roma",
+      "awayTeam": "AS Roma",
       "homeScore": null,
       "awayScore": null,
       "kickoff": "2026-12-27T14:00:00Z",
@@ -4826,7 +4826,7 @@
       "id": "51",
       "leagueId": "y",
       "player": "Paulo Dybala",
-      "team": "Roma",
+      "team": "AS Roma",
       "goals": 5,
       "position": 7
     },
